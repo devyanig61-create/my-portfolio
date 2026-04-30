@@ -2,15 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Devyani Portfolio</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 body {
     font-family: 'Poppins', sans-serif;
     margin: 0;
     background: #f4f6f7;
+     scroll-behavior: smooth;
 }
 
 header {
@@ -21,6 +26,7 @@ header {
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     position: sticky;
     top: 0;
+    z-index: 100;
 }
 
 nav a {
@@ -181,13 +187,13 @@ Useful in both urban and rural areas</p>
             <h3>Bridge with Load Detecting Sensor</h3>
             <p>Smart bridge model that monitors load using sensors.</p>
             <div class="card"><img src="l.png"></div>
+            <button onclick="openVideo()">Watch Project Video</button>
         </div>
 
         <div class="card">
             <h3>Portfolio Website</h3>
             <p>Designed and developed responsive portfolio using HTML & CSS.</p>
               <div class="Portfolio Website"><img src="-P.jpg"></div>
-            <button onclick="openVideo()">Watch Project Video</button>
         </div>
 
     </div>
@@ -237,10 +243,13 @@ Useful in both urban and rural areas</p>
 
     <h3>Send Message</h3>
 
-    <input type="text" placeholder="Your Name"><br>
-    <input type="email" placeholder="Your Email"><br>
-    <textarea placeholder="Your Message"></textarea><br>
-    <button>Send</button>
+    <form action="mailto:devyanig61@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Your Name" required><br>
+        <input type="email" name="Email" placeholder="Your Email" required><br>
+        <textarea name="Message" placeholder="Your Message" required></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+
 </section>
 
 <footer>
