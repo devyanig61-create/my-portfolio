@@ -119,7 +119,11 @@ footer {
     <p>Civil Engineering Student | MIT AOE Alandi Pune</p>
     <p>
         I am passionate about modern construction techniques and smart infrastructure.  
-        Interested in using technology like sensors and drones in civil engineering.  
+        Civil Engineering student at MIT AOE Alandi Pune with strong interest in 
+        structural engineering, smart infrastructure, and modern construction techniques.
+        I am passionate about applying technology like sensors and monitoring systems 
+        in real-world civil engineering problems.
+        <button onclick="scrollToContact()">Contact Me</button> 
     </p>
 </section>
 
@@ -128,9 +132,17 @@ footer {
     <h2>About Me</h2>
 
     <p>
-        I am a dedicated Civil Engineering student with strong interest in structural design,
-        smart systems, and innovative construction methods.
+        I am a dedicated Civil Engineering student with a strong academic background 
+        and a keen interest in designing safe, efficient, and sustainable structures. 
+        I enjoy working on innovative projects that combine civil engineering with 
+        modern technologies like sensors and automation systems.
     </p>
+    <h3>Education</h3>
+    <ul class="edu">
+        <li>10th Standard: 86%</li>
+        <li>12th Standard: 70%</li>
+        <li>First Year Engineering CGPA: 7.40</li>
+    </ul>
 
     <div class="container">
         <div class="card">
@@ -175,10 +187,19 @@ Useful in both urban and rural areas</p>
             <h3>Portfolio Website</h3>
             <p>Designed and developed responsive portfolio using HTML & CSS.</p>
               <div class="Portfolio Website"><img src="-P.jpg"></div>
+            <button onclick="openVideo()">Watch Project Video</button>
         </div>
 
     </div>
 </section>
+    <div id="videoModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeVideo()">&times;</span>
+        <video controls>
+            <source src="eses v.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
 
 
 <section class="section" id="certificates">
@@ -225,6 +246,19 @@ Useful in both urban and rural areas</p>
 <footer>
     <p>© 2026 Devyani Portfolio</p>
 </footer>
+    <script>
+function openVideo() {
+    document.getElementById("videoModal").style.display = "block";
+}
+
+function closeVideo() {
+    document.getElementById("videoModal").style.display = "none";
+}
+
+function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+}
+</script>
 
 </body>
 </html>
